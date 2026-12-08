@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.cache/
+tests/*.png
+tests/*.svg
+tests/*results*.json
+__pycache__/
+.DS_Store

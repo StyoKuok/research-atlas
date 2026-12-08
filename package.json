@@ -1,0 +1,21 @@
+{
+  "name": "interaction-research-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "prebuild": "node scripts/prepare-data.mjs",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:data": "python tests/validate.py"
+  },
+  "dependencies": {
+    "@xyflow/react": "13.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "vite": "8.4.2"
+  }
+}

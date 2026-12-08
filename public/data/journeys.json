@@ -1,0 +1,44 @@
+[
+  {
+    "id": "support",
+    "title": "What makes a prediction useful for action?",
+    "short": "Prediction → usable knowledge",
+    "color": "#5c7ad9",
+    "intro": "A model can predict well and still support the wrong decision. Follow the distinction from field foundations to current world models, my experiments, and a proposed test of action support.",
+    "steps": [
+      {"title":"The scientific question","caption":"Which differences in a physical model matter for the action a robot must execute next? Prediction error, representation quality and decision utility are related, but they are not interchangeable.","nodes":["question","decision","assess"],"focus":"decision"},
+      {"title":"The field already connects models to decisions","caption":"Value-aware model learning, value equivalence and planning-shaped representations establish this connection in different ways. Their policy families, deployment observations and evaluation interfaces determine the scope of the result.","nodes":["cluster-value","paper-2011.03506","paper-2610.11382"],"focus":"cluster-value"},
+      {"title":"AutoMan’s line: from prediction to executable imagination","caption":"DIPP couples prediction and planning; DynaDreamer conditions imagination on physical context; Hourglass separates a reusable world model from differentiable ego-dynamics. The scientific opportunity is to test a new contact interface, rather than simply add planning to prediction.","nodes":["automan","dipp","dyna","direction-physical","paper-2610.41330"],"focus":"direction-physical"},
+      {"title":"My evidence: prediction, readout and captured geometry","caption":"Predicting Physics, Choosing Actions separates state recovery, action consequences and realized choice. ObjectTwin distinguishes a better candidate from one supported by the captured object. Together they motivate an explicit account of what current evidence supports.","nodes":["vis","vis-readout","object","obj-align"],"focus":"vis"},
+      {"title":"The proposed extension","caption":"Assess whether credible physical explanations support a common feasible continuation. Compare against point-estimate and belief-aware control, with matched action coverage and readout. New contact support must be tested; a posterior or a low error alone does not certify it.","nodes":["assess","test"],"focus":"assess"}
+    ]
+  },
+  {
+    "id":"evidence",
+    "title":"When is another interaction worth its cost?",
+    "short":"Contact → worthwhile evidence",
+    "color":"#209f92",
+    "intro":"Contact changes both the object and what a robot can know. Explore how haptic inference, sparse sensing and decision-aware exploration lead to a testable research question.",
+    "steps":[
+      {"title":"The scientific question","caption":"When should a robot continue, observe again, or make a bounded contact? The answer depends on whether the resulting evidence changes a useful feasible action and repays the time, force and physical disturbance.","nodes":["question","acquire","probe"],"focus":"acquire"},
+      {"title":"Existing routes: dual control and active contact","caption":"Dual control already combines progress with information. Task-optimal exploration ties experimental design to an intended use. Active contact sensing shows why a physical measurement must be understood through its action and contact mode.","nodes":["cluster-evidence","paper-1510.03591","paper-2102.05214","paper-2110.03555"],"focus":"cluster-evidence"},
+      {"title":"The shared Lv–Campolo line","caption":"Haptic potentials and intrinsic metrics lead to joint estimation, planning and stiffness adaptation. Recent collaborator-led work adds pose beliefs and task-adaptive friction margins. Active touch and action under unresolved hypotheses are already established here.","nodes":["synergy","joint","potential","haptic","direction-haptics","paper-2610.36961"],"focus":"direction-haptics"},
+      {"title":"My evidence: a measurement is not the whole field","caption":"Sparse stress reconstruction makes the observation-to-field model explicit. ObjectTwin keeps free-space, visible-surface and unseen geometry distinct. The common lesson is to ask which new observation can resolve an action-relevant alternative.","nodes":["pdl","method-conditioning","object","obj-align"],"focus":"pdl"},
+      {"title":"The proposed extension","caption":"Compare direct execution and evidence-producing contacts at the same horizon and budget. Expose or withhold the informative measurement from the same probe while preserving ordinary safety feedback. An unrestricted optimal feedback policy already includes useful probes.","nodes":["probe","test"],"focus":"probe"}
+    ]
+  },
+  {
+    "id":"reuse",
+    "title":"What should a robot retain after adapting?",
+    "short":"Adaptation → validated reuse",
+    "color":"#9270ce",
+    "intro":"An improved fit or successful update does not establish reusable physical knowledge. Trace the interfaces between context, model change, retention and new-action tests.",
+    "steps":[
+      {"title":"The scientific question","caption":"Which observations should update the current belief, which should change a model, and what evidence justifies retaining that change for a new interaction? These are separate decisions.","nodes":["question","retain","revise"],"focus":"retain"},
+      {"title":"Existing routes: adaptation and retention","caption":"Context-based meta-learning, modular growth, parameter protection and replay solve different parts of the problem. Their task priors, memory budgets and task-identification assumptions are part of the comparison.","nodes":["cluster-context","cluster-memory","paper-1903.08254","paper-1612.00796"],"focus":"cluster-memory"},
+      {"title":"AutoMan’s line: feedback, commitment and evaluation","caption":"Recent coauthored work already regulates optimizer-step magnitude and whether to commit an update. ContinualDrive and task-order evaluation show why release criteria, references and retained capability matter. A new agenda must extend this account specifically, not rename update gating.","nodes":["automan","direction-deployment","paper-2612.09568","paper-2611.32529"],"focus":"direction-deployment"},
+      {"title":"My evidence: interface gains are not transferable knowledge","caption":"Context interventions distinguish architecture from information use. Residual-dynamics comparisons separate calibration, correction constraints and integration location. New actions, materials and full executions can reverse a favorable fitting result.","nodes":["meta","meta-intervene","residual","res-transfer","dynamo"],"focus":"residual"},
+      {"title":"The proposed extension","caption":"Store the observation/response interface and tested contact scope with an experience. Validate persistent revisions on independent actions, old capabilities and A–B–A recurrence. If a simpler calibration or unchanged model matches the result, additional revision is not justified.","nodes":["revise","test"],"focus":"revise"}
+    ]
+  }
+]
