@@ -30,7 +30,7 @@ These are lenses onto the same node identities, relationships and saved coordina
 
 ## Data model
 
-`atlas.json` stores research nodes, sources, papers, topic routes, lab directions, aims, paths and typed edges. Rendering uses the same records in all lenses. Node status and relationship provenance are separate from color/position.
+`atlas.json` stores research nodes, sources, papers, topic routes, lab directions, aims, paths and typed edges. `journeys.json` curates the three question-led introductions. Rendering uses the same records in guided and free exploration. Node status and relationship provenance are separate from color/position.
 
 Required research fields are populated only when supported. Missing full-method verification is labeled explicitly; bibliography-only records do not receive fabricated experimental settings.
 
@@ -57,4 +57,4 @@ Required research fields are populated only when supported. Missing full-method 
 5. Agenda aims, controls and roadmap.
 6. Responsive/accessibility checks and public deployment.
 
-The technology choice remains subordinate to this contract. The current SVG/DOM implementation uses original, dependency-free production code; it must satisfy the same interactions that a React Flow implementation would need to satisfy.
+The current implementation uses React, React Flow and Vite. The default entry introduces three questions before revealing representative papers. The free mode is a semantic relationship network rather than a rigid tree. Circular marks and open labels replace the earlier boxed-node prototypes. The source records remain independent of components.
